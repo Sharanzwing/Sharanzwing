@@ -18,7 +18,7 @@
 ### ⚡ About Me
 
 - 📍 Based in **Chennai, India**
-- 💼 **Creative Full-Stack Developer & AI Systems Engineer** with **3+ years** of hands-on experience building high-performance web applications, 3D WebGL experiences, and resilient cloud architectures.
+- 💼 **Creative Full-Stack Developer & AI Systems Engineer** with **1+ years** of hands-on experience building high-performance web applications, 3D WebGL experiences, and resilient cloud architectures.
 - 🔭 **Currently Building:** High-performance Next.js web applications & interactive Three.js 3D experiences.
 - 🚀 **Passionate About:** 60fps animations, WebGL visual depth, sub-second API latencies, and agentic AI pipelines.
 - 💬 **Ask Me About:** React, Next.js, Three.js, Node.js, AI workflows, and Git.
