@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,25,30&height=220&section=header&text=SHARAN%20RAJ&fontSize=52&fontColor=00f2fe&desc=Creative%20Full-Stack%20Developer%20%7C%20AI%20Workflows%20Specialist&descSize=20&descAlignY=68&descAlign=50" width="100%"/>
 
   <p align="center">
-    <strong>Crafting cinematic digital experiences at the intersection of design, code, and storytelling.</strong>
+    <strong>Crafting cinematic digital experiences and scalable full-stack architectures.</strong>
   </p>
 
   <p align="center">
@@ -18,10 +18,10 @@
 ### ⚡ About Me
 
 - 📍 Based in **Chennai, India**
-- 💼 **Creative Full-Stack Developer & AI Systems Engineer** with **1+ years** of hands-on experience building high-performance web applications, 3D WebGL experiences, and resilient cloud architectures.
-- 🔭 **Currently Building:** High-performance Next.js web applications & interactive Three.js 3D experiences.
-- 🚀 **Passionate About:** 60fps animations, WebGL visual depth, sub-second API latencies, and agentic AI pipelines.
-- 💬 **Ask Me About:** React, Next.js, Three.js, Node.js, AI workflows, and Git.
+- 💼 **Creative Full-Stack Developer & AI Systems Engineer** with **1+ years** of hands-on experience building enterprise monorepos, SaaS platforms, and interactive 3D WebGL interfaces.
+- 🔭 **Currently Building:** Full-stack enterprise suites with **TypeScript**, **Turborepo**, **Prisma ORM**, and **Supabase**.
+- 🚀 **Passionate About:** End-to-end type safety, 60fps animations, sub-second API latencies, and agentic AI pipelines.
+- 💬 **Ask Me About:** React, Next.js, TypeScript, Three.js, Node.js, Prisma, Supabase, and Git workflows.
 - ⚡ **Philosophy:** Every pixel has purpose; every interaction tells a story.
 
 ---
@@ -30,8 +30,10 @@
 
 #### 🌐 Frontend & Mobile Engineering
 <p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -39,12 +41,16 @@
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
   <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 </p>
 
 #### ⚙️ Backend, Microservices & Databases
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -54,6 +60,8 @@
 
 #### ☁️ Cloud, CI/CD & DevOps
 <p>
+  <img src="https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Playwright_E2E-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
@@ -67,19 +75,21 @@
   <img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/Cursor%20IDE-000000?style=for-the-badge&logo=visualstudiocode&logoColor=00f2fe" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Razorpay_Gateway-02042B?style=for-the-badge&logo=razorpay&logoColor=3395FF" />
   <img src="https://img.shields.io/badge/Microsoft%20Power%20Pages-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft%20Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white" />
 </p>
 
 ---
 
-### 🌟 Featured Work & Architectures
+### 🌟 Featured Work & Production Architectures
 
-| Project | Description | Tech Stack |
+| System / Platform | Architecture & Highlights | Tech Stack |
 | :--- | :--- | :--- |
-| **Neon Cipher** | Cyberpunk-inspired web platform with real-time 3D WebGL shaders and dynamic lighting. | `Three.js` `WebGL` `GSAP` `React` |
-| **Shadow Protocol** | Immersive cinematic portfolio featuring scroll-driven cinematography and ambient audio. | `Next.js` `Framer Motion` `Howler.js` |
-| **Pulse Engine** | Real-time SaaS analytics dashboard with interactive data visualization and micro-interactions. | `Vue.js` `D3.js` `Node.js` `WebSockets` |
+| **FGS-TableMint** | Modern restaurant POS & table management suite with QR code generation, Supabase realtime backend, dynamic receipt generation, and live analytics. | `React` `TypeScript` `Supabase` `Tailwind CSS` `Recharts` |
+| **Saloon Platform** | Enterprise multi-application monorepo (Admin Portal, Partner Dashboard, Customer Web & Core API) with Prisma ORM, Razorpay payments, Firebase, and Playwright E2E testing. | `Turborepo` `TypeScript` `Express` `Prisma` `Razorpay` `Playwright` |
+| **Ferrando Global Solutions** | High-performance agency web experience engineered with custom glassmorphism design tokens, fluid layouts, and responsive micro-interactions. | `React` `Vite` `Tailwind CSS` `Framer Motion` |
+| **Neon Cipher** | Cyberpunk visual identity and web platform with real-time 3D Three.js WebGL shaders and dynamic lighting. | `Three.js` `WebGL` `GSAP` `React` |
 
 ---
 
