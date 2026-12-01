@@ -18,11 +18,11 @@
 ### ⚡ About Me
 
 - 📍 Based in **Chennai, India**
-- 💼 **Creative Full-Stack Developer & AI Systems Engineer** with **1+ years** of hands-on experience building enterprise monorepos, SaaS platforms, and interactive 3D WebGL interfaces.
+- 💼 **Creative Full-Stack Developer & AI Systems Engineer** with **3+ years** of hands-on experience building enterprise monorepos, SaaS platforms, and interactive 3D WebGL interfaces.
 - 🔭 **Currently Building:** Full-stack enterprise suites with **TypeScript**, **Turborepo**, **Prisma ORM**, and **Supabase**.
 - 🚀 **Passionate About:** End-to-end type safety, 60fps animations, sub-second API latencies, and agentic AI pipelines.
 - 💬 **Ask Me About:** React, Next.js, TypeScript, Three.js, Node.js, Prisma, Supabase, and Git workflows.
-- ⚡ **Philosophy:** Every pixel has purpose; every interaction tells a story.
+- ⚡ **Philosophy:** Every pixel has purpose; every architecture built to scale.
 
 ---
 
@@ -89,14 +89,13 @@
 | **FGS-TableMint** | Modern restaurant POS & table management suite with QR code generation, Supabase realtime backend, dynamic receipt generation, and live analytics. | `React` `TypeScript` `Supabase` `Tailwind CSS` `Recharts` |
 | **Saloon Platform** | Enterprise multi-application monorepo (Admin Portal, Partner Dashboard, Customer Web & Core API) with Prisma ORM, Razorpay payments, Firebase, and Playwright E2E testing. | `Turborepo` `TypeScript` `Express` `Prisma` `Razorpay` `Playwright` |
 | **Ferrando Global Solutions** | High-performance agency web experience engineered with custom glassmorphism design tokens, fluid layouts, and responsive micro-interactions. | `React` `Vite` `Tailwind CSS` `Framer Motion` |
-| **Neon Cipher** | Cyberpunk visual identity and web platform with real-time 3D Three.js WebGL shaders and dynamic lighting. | `Three.js` `WebGL` `GSAP` `React` |
 
 ---
 
 ### 📊 GitHub Activity & Metrics
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Sharanzwing&theme=radical&hide_border=true&background=08070b&stroke=00f2fe&ring=00f2fe&fire=00f2fe&currStreakLabel=00f2fe" alt="GitHub Streak & Total Contributions" width="95%" />
+  <img src="https://streak-stats.demolab.com/?user=Sharanzwing&timezone=Asia%2FKolkata&theme=radical&hide_border=true&background=08070b&stroke=00f2fe&ring=00f2fe&fire=00f2fe&currStreakLabel=00f2fe" alt="GitHub Streak & Total Contributions" width="95%" />
 </div>
 
 <div align="center">
