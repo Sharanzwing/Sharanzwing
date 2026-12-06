@@ -18,7 +18,7 @@
 ### ⚡ About Me
 
 - 📍 Based in **Chennai, India**
-- 💼 **Creative Full-Stack Developer & AI Systems Engineer** with **3+ years** of hands-on experience building enterprise monorepos, SaaS platforms, and interactive 3D WebGL interfaces.
+- 💼 **Creative Full-Stack Developer & AI Systems Engineer** with **1+ years** of hands-on experience building enterprise monorepos, SaaS platforms, and interactive 3D WebGL interfaces.
 - 🔭 **Currently Building:** Full-stack enterprise suites with **TypeScript**, **Turborepo**, **Prisma ORM**, and **Supabase**.
 - 🚀 **Passionate About:** End-to-end type safety, 60fps animations, sub-second API latencies, and agentic AI pipelines.
 - 💬 **Ask Me About:** React, Next.js, TypeScript, Three.js, Node.js, Prisma, Supabase, and Git workflows.
