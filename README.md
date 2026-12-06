@@ -105,5 +105,5 @@
 ---
 
 <div align="center">
-  <p><em>© 2026 Sharan Raj · Built with passion & modern web technologies</em></p>
+  <p><em>© 2026 Sharan Raj R · Built with passion & modern web technologies</em></p>
 </div>
